@@ -39,7 +39,3 @@ The adjustment is strength times tanh of the absolute gap. It reduces the spatia
 ### Scope
 
 This is a modular reference implementation. The temporal assignment is supplied as consecutive integer indices, independent of the tree. Spatial assignment is derived from the tree. The included mask feature layout, linear TIE projection and two-layer expert networks are replaceable implementation choices. The package makes no claim to reproduce fitted experimental checkpoints. The tests check mathematical identities and module behavior.
-
-## Related project
-
-[HD-TTS](https://github.com/marshka/hdtts) is maintained separately by Ivan Marisca, Cesare Alippi and Filippo Maria Bianchi. ObsCast Core does not depend on or redistribute its source code.
